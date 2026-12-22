@@ -1,17 +1,1 @@
-{
-  "name": "TKR 2 CONNECT",
-  "short_name": "TKR 2",
-  "description": "Aplikasi kelas X TKR 2: jadwal, tugas, pengumuman, kehadiran, kas, dan piket.",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#0b1220",
-  "theme_color": "#0b1220",
-  "lang": "id",
-  "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
-}
+{"background_color":"#242328","description":"Aplikasi pengelola kelas X TKR 2: jadwal, piket, tugas, pengumuman, kehadiran, dan kas kelas.","display":"standalone","icons":[{"purpose":"any","sizes":"192x192","src":"icon-192.png","type":"image/png"},{"purpose":"any","sizes":"512x512","src":"icon-512.png","type":"image/png"},{"purpose":"maskable","sizes":"512x512","src":"icon-512.png","type":"image/png"}],"lang":"id","name":"Class Connect","orientation":"portrait","scope":"./","short_name":"Class Connect","start_url":"./index.html","theme_color":"#242328"}
